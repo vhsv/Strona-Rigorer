@@ -1,0 +1,142 @@
+@media only screen and (max-width: 1019px)
+{
+   /* HEADER */
+   header span:not(.shopnownapis)
+   {
+      display: none;
+   }
+   .iloscwcart
+   {
+     display: none;
+   }
+   header svg
+   {
+      margin-right: -20px;
+   }
+   header input, header button, select
+   {
+      display: none;
+   }
+   header img
+   {
+      min-width: 10px;
+      max-width: 60%;
+      top: 40px;
+      margin-left: 60px;
+   }
+   .header-bottom
+   {
+      display: flex;
+      justify-content: center;
+   }
+   .header-bottom .logo
+   {
+      display: flex;
+      justify-content: center;
+   }
+   /* NAWIGACJA */
+   nav
+   {
+       margin-top: 10px;
+       background-color: #232323;
+       width: 100%;
+       display: flex;
+       height: 50px;
+       width: 13%;
+       transition: 0.5s;
+   }
+   nav:hover
+   {
+      width: 100%;
+   }
+   nav:hover a
+   {
+      width: 100%;
+      display: flex;
+   }
+   nav:hover .nawigatory
+   {
+      width: 85%;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+
+   }
+   .nawigatory a
+   {
+      display: none;
+
+   }
+   .nawigatory h4
+   {
+      font-size: 10px;
+   }
+   /* NAWIGATOR */
+   .nawigator
+   {
+      color: rgb(129, 129, 129);
+      font-weight: 400;
+      display: flex;
+      flex-wrap: wrap;
+      font-size: 12px;
+      width: 100%;
+      margin: auto;
+      margin-top: 20px;
+   }
+   .nawigator a 
+   {
+      width: 100%;
+   }
+   /* -------------------MAIN---------------------- */
+   .hotsale
+   {
+      display: none;
+   }
+   section
+   {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+   }
+   section img
+   {
+      max-width: 430px;
+       min-width: 30%;
+   }
+   figure
+   {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+   }
+   /* OPIS PRODUKTU */
+   .opisprod
+   {
+      margin: 0;
+      width: 100%;
+      
+   }
+   .kol2
+   {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+   }
+   .kol2 span
+   {
+      margin-top: 10px;
+    font-size: 10px;
+   }
+   .kol2 img
+   {
+    
+      cursor: pointer;
+   }
+   .caption
+   {
+      display: flex;
+      color: gray;
+      justify-content: space-between;
+   }
+
+}

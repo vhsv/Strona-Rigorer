@@ -1,0 +1,427 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+}
+
+/* ------------------------NAGLOWEK ----------------------*/
+
+/* PASEK SHOPNOW */
+.shopnow
+{
+    color: #bb7075;
+    padding: 8px;
+    text-align: center;
+    font-size: 15px;
+    background-color: #ffe8e8;
+}
+/* GORNY HEADER ---------------*/
+.header-top
+{
+    width: 65%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: flex-end;
+    margin: auto;
+    margin-top: 10px;
+}
+/* SEARCHBAR */
+.searchicon
+{
+    background-color: #fafafa;
+    width: 30px;
+    border: none;
+    box-shadow: 2px 2px 2px 1px rgb(199, 199, 199);
+    cursor: pointer;
+    height: 30px;
+}
+.header-top input
+{
+    background-color: #fafafa;
+    border: none;
+    padding: 5px;
+    width: 130px;
+    height: 30px;
+    box-shadow: 1px 2px 2px 1px rgb(199, 199, 199);
+    margin-left: 20px;
+}
+.header-top input:focus
+{
+    outline: none;
+}
+.header-top select
+{
+    background-color: white;
+    padding: 5px 5px 5px 15px;
+    border: 1px solid white;
+    scroll-behavior: smooth;
+}
+.header-top select:focus
+{
+    background-color: white;
+    padding: 5px 5px 5px 15px;
+    border: 1px solid white;
+}
+.header-top option:hover
+{
+    background-color: #fff;
+
+}
+.header-top span
+{
+    font-size: 13px;
+    color: rgb(56, 56, 56);
+    align-self: center;
+    margin-right: 30px;
+}
+/* DOLNY HEADER---------------- */
+.header-bottom
+{
+    background-color: rgb(255, 255, 255);
+    width: 65%;
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+}
+/* LOGO */
+.header-bottom .logo img
+{
+    width: 250px;
+    cursor:pointer;
+}
+
+/* IKONY */
+.header-bottom svg
+{
+    width: 20px;
+    margin-left: 30px;
+    cursor: pointer;
+}
+.header-bottom svg:hover
+{
+    transform: scale(1.2);
+    transition: 0.4s;
+}
+
+.header-bottom .pozostaleinfo
+{
+    color: rgb(85, 85, 85);
+    display: flex;
+    font-size: 12px;
+}
+.header-bottom .pozostaleinfo span:not(.iloscwcart span)
+{
+    align-self:center;
+    margin: 6px;
+    cursor: pointer;
+    padding: 2px;
+    margin-top: 10px;
+}
+.header-bottom .pozostaleinfo span:hover:not(.iloscwcart span)
+{
+    border-bottom:1px solid black;
+}
+@media only screen and (min-width: 1019px)
+{
+.header-bottom .pozostaleinfo .iloscwcart
+{
+    display: flex;
+    background-color: #ffe5e5;
+    border-radius: 100%;
+    height: 25px;
+    width: 25px;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    cursor: pointer;
+    
+}
+}
+.header-bottom .pozostaleinfo .logowanie
+{
+    margin-left: 30px;
+}
+.iloscwcart:hover
+{
+    color: #a74e58;
+}
+/* -------------------------------------NAWIGACJA--------------------------------------- */
+
+
+nav
+{
+    margin-top: 10px;
+    background-color: #232323;
+    width: 100%;
+    display: flex;
+}
+nav .nawigatory
+{
+    width: 50%;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    justify-content: space-evenly;
+    align-items: center;
+}
+nav a
+{
+    transition: 0.3s;
+    color: white;
+    text-decoration: none;
+}
+nav h4
+{
+    font-size: 12px;
+}
+nav .nawigatory a:hover
+{
+    transform: scale(1.1);
+}
+nav svg
+{
+    padding: 0;
+    margin: 0;
+    width: 30px;
+    position: relative;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* -----------------NAWIGATOR -----------------------------*/
+@media only screen and (min-width: 1019px)
+{
+.nawigator
+{
+    color: rgb(129, 129, 129);
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    width: 70%;
+    margin: auto;
+    margin-top: 20px;
+}
+}
+.nawigator a
+{
+    color: rgb(129, 129, 129);
+    text-decoration: none;
+    margin-right: 7px;
+ 
+}
+/* --------------MAIN SEKCJA---------------- */
+section
+{
+    width: 70%;
+    margin: auto;
+    margin-top: 45px;
+    display: flex;
+}
+/* ASIDE HOT SALES */
+.hotsale
+{
+    width: 15%;
+    font-weight: 500;
+    font-size: smaller;
+}
+aside.hotsale ul
+{
+    list-style-type: none;
+    padding: 0;
+}
+aside.hotsale ul li
+{
+    transition: 0.3s;
+    padding-bottom: 15px;
+}
+aside.hotsale ul li:hover
+{
+    cursor: pointer;
+    color: #d18f96;
+    transform: translateX(5px);
+}
+/* ANIMACJA HOT SALES */
+
+aside.hotsale h4
+{
+    border-bottom: 1px solid rgb(211, 211, 211);
+    padding-bottom: 10px;
+}
+/*--------------- MAIN ------------------*/
+@media only screen and (min-width: 1019px)
+{
+main
+{
+    margin-left: 60px;
+    margin-top: 20px;
+    width: 35%;
+}
+main figure
+{
+    display: flex;
+    flex-wrap: wrap;
+}
+main .mainobraz
+{
+    max-width: 100%;
+    min-width: 200px;
+    transition: 0.3s;
+
+}
+main .widgety
+{
+    margin: auto;
+    margin-top: 30px;
+    max-width: 100%;
+    min-width: 100px;
+}
+main img.mainobraz:hover
+{
+    transform: scale(1.1) rotatez(2deg);
+}
+}
+/* ASIDE OPIS PRODUKTU */
+@media only screen and (min-width: 1019px)
+{
+aside.opisprod 
+{
+    width: 40%;
+}
+.opisprod .caption
+{
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.caption .col1
+{
+    font-size: 13px;
+}
+.caption .col2
+{
+    font-size: 13px;
+    color: rgb(131, 131, 131);
+    margin: auto;
+    margin-left: 30px;
+}
+.timeoffer
+{
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+.time
+{
+    color: rgb(153, 153, 153);
+    border-bottom: 1px solid gray;
+    max-width: 250px;
+}
+
+.licznik
+{
+    margin-left: 20px;
+}
+.opispodcena
+{
+    color: rgb(99, 99, 99);
+    font-size: 14px;
+}
+}
+/* COLOR I ROZMIAR */
+.colorsize
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -12px;
+}
+.colornapis
+{
+    display: flex;
+    align-items: center;
+}
+.colornapis p
+{
+    margin-left: 10px;
+}
+.colorsize .kol2 span
+{
+    cursor: pointer;
+    border-bottom: 1px solid gray;
+    color: gray;
+}
+.colorsize .kol2
+{
+    margin-top: -35px;
+}
+.colorsize .kol2 img
+{
+
+    margin-right: 7px;
+    margin-bottom: -11px;
+}
+.colorsize .kolor
+{
+    cursor: pointer;
+    background-color: pink;
+    background: url(pink.png);
+    background-size: contain;
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    border: 1px solid black;
+    transition: 0.2s;
+}
+.colorsize .kolor2
+{
+    cursor: pointer;
+    background-color: rgb(127, 193, 251);
+    background: url(blue.png);
+    background-size: contain;
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    border: 1px solid black;
+    margin-left: 10px;
+    transition: 0.2s;
+}
+.colorsize .kolor2:hover
+{
+   transform: scale(1.1);
+}
+.colorsize .kolor:hover
+{
+   transform: scale(1.1);
+}
+.wyborcolor
+{
+    display: flex;
+}
+/* WYBOR ROZMIARU */
+aside .wyborsize
+{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+.wyborsize div
+{
+    border: 1px solid rgb(163, 163, 163);
+    border-radius: 30px;
+    padding: 5px;
+    font-size: 14px;
+    margin: 5px;
+    cursor: pointer;
+    color: black;
+}
+.wyborsize div:hover
+{
+    color: black;
+    border: 1px solid black;
+    background-color: rgb(235, 234, 234);
+}
